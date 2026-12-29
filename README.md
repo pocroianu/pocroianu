@@ -11,6 +11,7 @@ Software Engineer & Game Developer — building interactive web apps, games, and
 - **[Romania Salary Calculator](https://pocroianu.net/calculator-salariu/)** — Gross-to-net salary & tax breakdown for Romania ([code](https://github.com/pocroianu/calculator-salariu))
 - **[Romania Pension Calculator](https://pocroianu.net/calculator-pensie/)** — Pilonul 1 public pension estimator ([code](https://github.com/pocroianu/calculator-pensie))
 - **[EU Salaries: Gross to Net](https://pocroianu.net/eu-salaries-gross-to-net/)** — Gross-to-net pay comparison across the EU ([code](https://github.com/pocroianu/eu-salaries-gross-to-net))
+- **[Wattmeter](https://pocroianu.net/wattmeter/)** — Estimate PC electricity costs and savings from shutting down ([code](https://github.com/pocroianu/wattmeter))
 - **[pixi-typescript-webpack](https://github.com/pocroianu/pixi-typescript-webpack)** — Starter template for 2D Pixi.js apps with TypeScript & Webpack
 
 #### Background

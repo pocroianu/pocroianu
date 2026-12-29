@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 244" width="960" height="244" role="img" aria-labelledby="name">
+  <title id="name">Geani Pocroianu — Software engineer and game developer</title>
+  <defs>
+    <pattern id="grid" width="36" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 10 18 0 36 10 18 20Z" fill="none" stroke="#285255" stroke-width=".8"/>
+    </pattern>
+    <linearGradient id="fade"><stop offset=".45" stop-color="#0b2528"/><stop offset="1" stop-color="#0b2528" stop-opacity="0"/></linearGradient>
+    <g id="tile">
+      <path d="M-9 0 0 5 9 0V12L0 17-9 12Z" fill="currentColor"/>
+      <path d="M0 5 9 0V12L0 17Z" fill="#062327" opacity=".38"/>
+      <path d="M-9 0 0-5 9 0 0 5Z" stroke="#0b2528" stroke-opacity=".3" stroke-width=".65"/>
+    </g>
+  </defs>
+  <rect width="960" height="244" fill="#0b2528"/>
+  <rect width="960" height="244" fill="url(#grid)"/>
+  <rect width="960" height="244" fill="url(#fade)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="44" y="117" fill="#f3fff9" font-size="61" font-weight="700" letter-spacing="-2.5">Geani Pocroianu</text>
+    <text x="47" y="163" fill="#91ebc9" font-size="34">Software &amp; game developer</text>
+  </g>
+  <g transform="translate(720 110)">
+    <use xlink:href="#tile" x="0" y="-50" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-18" y="-50" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-36" y="-50" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="9" y="-45" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-9" y="-45" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="-27" y="-45" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-45" y="-45" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-63" y="-45" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="18" y="-40" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="0" y="-40" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-18" y="-40" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-36" y="-40" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="-54" y="-40" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-72" y="-40" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="9" y="-35" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-9" y="-35" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="-27" y="-35" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-45" y="-35" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-63" y="-35" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="-81" y="-35" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="18" y="-30" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="0" y="-30" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-18" y="-40" fill="#133c40" color="#071e26"/>
+    <use xlink:href="#tile" x="-36" y="-40" fill="#133c40" color="#071e26"/>
+    <use xlink:href="#tile" x="-54" y="-30" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-72" y="-30" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-90" y="-30" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="27" y="-25" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="9" y="-25" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-9" y="-25" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="-27" y="-35" fill="#133c40" color="#071e26"/>
+    <use xlink:href="#tile" x="-45" y="-25" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-63" y="-25" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="-81" y="-25" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-99" y="-25" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="36" y="-20" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="18" y="-20" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="0" y="-20" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-18" y="-30" fill="#133c40" color="#071e26"/>
+    <use xlink:href="#tile" x="-36" y="-30" fill="#133c40" color="#071e26"/>
+    <use xlink:href="#tile" x="-54" y="-20" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-72" y="-20" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-90" y="-20" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="-108" y="-20" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="45" y="-15" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="27" y="-15" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="9" y="-15" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-9" y="-15" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="-27" y="-15" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-45" y="-15" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-63" y="-15" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="-81" y="-15" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-99" y="-15" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="72" y="-10" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="54" y="-10" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="36" y="-10" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="18" y="-10" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="0" y="-10" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-18" y="-10" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-36" y="-10" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="-54" y="-10" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-72" y="-10" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-90" y="-10" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="-108" y="-10" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="81" y="-5" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="63" y="-5" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="45" y="-5" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="27" y="-5" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="9" y="-5" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-9" y="-8" fill="#164e51" color="#083232"/>
+    <use xlink:href="#tile" x="-27" y="-5" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-45" y="-5" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="-63" y="-5" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="-81" y="-5" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="-99" y="-5" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="90" y="0" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="72" y="0" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="54" y="0" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="36" y="0" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="18" y="0" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="0" y="-3" fill="#164e51" color="#083232"/>
+    <use xlink:href="#tile" x="-18" y="0" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="81" y="5" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="63" y="5" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="45" y="5" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="27" y="5" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="9" y="2" fill="#164e51" color="#083232"/>
+    <use xlink:href="#tile" x="-9" y="5" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="90" y="10" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="72" y="10" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="54" y="0" fill="#ffce78" color="#c97438"/>
+    <use xlink:href="#tile" x="36" y="0" fill="#ffce78" color="#c97438"/>
+    <use xlink:href="#tile" x="18" y="10" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="0" y="10" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="81" y="15" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="63" y="15" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="45" y="15" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="27" y="15" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="9" y="15" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="90" y="20" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="72" y="20" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="54" y="10" fill="#ffce78" color="#c97438"/>
+    <use xlink:href="#tile" x="36" y="10" fill="#ffce78" color="#c97438"/>
+    <use xlink:href="#tile" x="18" y="20" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="81" y="25" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="63" y="25" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="45" y="25" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="27" y="25" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="9" y="25" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="72" y="30" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="54" y="30" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="36" y="30" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="18" y="30" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="81" y="35" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="63" y="35" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="45" y="35" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="27" y="35" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="9" y="35" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="72" y="40" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="54" y="40" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="36" y="40" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="18" y="40" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="63" y="45" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="45" y="45" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="27" y="45" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="9" y="45" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="54" y="50" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="36" y="50" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="18" y="50" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="45" y="55" fill="#74edc4" color="#109072"/>
+    <use xlink:href="#tile" x="27" y="55" fill="#53dcb0" color="#109072"/>
+    <use xlink:href="#tile" x="9" y="55" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="36" y="60" fill="#62e6b9" color="#109072"/>
+    <use xlink:href="#tile" x="18" y="60" fill="#74edc4" color="#109072"/>
+  </g>
+</svg>

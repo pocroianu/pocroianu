@@ -1,4 +1,4 @@
-[![Geani Pocroianu — Software engineer and game developer](./gamepad.svg)](https://pocroianu.net/)
+[![Geani Pocroianu — Software Engineer](./gamepad.svg)](https://pocroianu.net/)
 
 I build 2D games at **Waterford Research Romania**. I also build TypeScript and React tools that show how taxes affect take-home pay in Romania and across the EU.
 
